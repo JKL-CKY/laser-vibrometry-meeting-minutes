@@ -1,0 +1,2 @@
+# laser-vibrometry-meeting-minutes
+基于激光测振仪远程声波获取的间谍级会议纪要全栈系统，集成GCC-PHAT TDOA声源定位算法、librosa极端低信噪比音频增强（去卷积）、Fernet对称加密邮件发送及WebSocket实时进度推送，适用于合法授权的安全测试场景
